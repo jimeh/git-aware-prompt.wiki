@@ -36,4 +36,6 @@ fi
 unset color_prompt force_color_prompt
 ```
 
+Notice the use of double quote `"` and not single quote `'` anymore.
+
 During testing you can just as with the `.bash_profile` source the `.bashrc` by writing `source ~/.bashrc` to apply the changes.
